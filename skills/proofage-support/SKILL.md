@@ -15,7 +15,8 @@ Use the `proofage` MCP server. If it is not connected, tell the user to sign in:
 | Approval rate or other dashboard figures | `get-verification-stats`. It gives the same numbers as the console's dashboard, for live workspaces. |
 | Did someone verify more than once? Find verifications for a user | `list-verifications`, filtered by `external_id`. |
 | Send a verification link | `create-verification` in the right workspace (see `list-workspaces`). It returns the URL to send. |
-| A webhook did not arrive or the handler fails | `list-webhook-deliveries`. To send a failed delivery again, `retry-webhook-delivery`. In a test workspace, `get-webhook-delivery-request` returns the exact signed request to replay against a local handler. The last two need the Administrator or Developer role. |
+| A webhook did not arrive or the handler fails | `list-webhook-deliveries`. To send a failed delivery again, use `retry-webhook-delivery`; to send the latest delivery of a verification again whatever the answer was, use `resend-webhook-delivery`. In a test workspace, `get-webhook-delivery-request` returns the exact signed request to replay against a local handler. The last three need the Administrator or Developer role. |
+| A webhook was answered with `403`, `406`, `429` or `503` and an HTML page | The site's firewall stopped it, usually a Cloudflare challenge (`Just a moment...`). Read `/integration/webhooks-blocked` with `read-docs-page`, tell the user the address to allow and the webhook path, and send the delivery again with `resend-webhook-delivery` once they have changed the firewall. |
 | A document field was read wrongly | `correct-document-fields`. The status stays the same and no check is re-run. Administrator or Support specialist role. |
 
 ## Blocking, unblocking and erasing

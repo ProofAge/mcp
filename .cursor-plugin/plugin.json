@@ -1,7 +1,7 @@
 {
   "name": "proofage",
   "displayName": "ProofAge",
-  "version": "1.1.1",
+  "version": "1.2.0",
   "description": "Add age verification and identity verification (KYC) to your app with ProofAge, then look up verifications, replay webhooks and handle erasure requests.",
   "author": {"name": "ProofAge", "email": "support@proofage.net"},
   "homepage": "https://docs.proofage.net/integration/mcp/overview",
