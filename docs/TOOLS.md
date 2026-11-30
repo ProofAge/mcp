@@ -68,7 +68,7 @@ List verifications with optional filters. The date range may not exceed 31 days.
 
 Type: read. Roles: Administrator, Developer, Support specialist.
 
-Get the full detail of a single verification, including media (videos excluded), exactly as shown in the admin UI. The authoritative outcome reason is `decision.final_reason` (with `reason_label`/`severity`/`scope`); `result_summary` is a non-authoritative pipeline snapshot that can be stale — do not read the decline/resubmit reason from it.
+Get the full detail of a single verification, including media (videos excluded), exactly as shown in the admin UI. Media links are fresh storage links valid for 30 minutes. The authoritative outcome reason is `decision.final_reason` (with `reason_label`/`severity`/`scope`); `result_summary` is a non-authoritative pipeline snapshot that can be stale — do not read the decline/resubmit reason from it.
 
 ### `get-verification-stats`
 

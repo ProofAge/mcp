@@ -13,7 +13,7 @@
   {
     "name": "get-verification",
     "title": "Get Verification",
-    "description": "Get the full detail of a single verification, including media (videos excluded), exactly as shown in the admin UI. The authoritative outcome reason is `decision.final_reason` (with `reason_label`/`severity`/`scope`); `result_summary` is a non-authoritative pipeline snapshot that can be stale — do not read the decline/resubmit reason from it.",
+    "description": "Get the full detail of a single verification, including media (videos excluded), exactly as shown in the admin UI. Media links are fresh storage links valid for 30 minutes. The authoritative outcome reason is `decision.final_reason` (with `reason_label`/`severity`/`scope`); `result_summary` is a non-authoritative pipeline snapshot that can be stale — do not read the decline/resubmit reason from it.",
     "read_only": true,
     "roles": [
       "administrator",
