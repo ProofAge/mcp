@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.1
+
+- The integration skill names the Go SDK (`github.com/ProofAge/go-sdk`) and the Ruby SDK (the `proofage` gem) among the official server SDKs, as the published integration prompt does.
+
 ## 1.2.0
 
 - Webhooks blocked by the site's firewall. The integration prompt now checks that the test webhook, and later the first live one, reached the handler. If a Cloudflare challenge or another firewall answered instead, the agent reads the new docs page and tells the user what to allow. Both skills and the rule describe the signs (a `403`, `429` or `503` with an HTML page) and the fix; the support skill adds `resend-webhook-delivery`.

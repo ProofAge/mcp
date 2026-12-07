@@ -26,9 +26,10 @@ Use the ProofAge MCP server and follow its onboarding order:
    (quick start, server SDKs, browser SDK, webhooks, testing).
 3. Write the integration:
    - install the official ProofAge server SDK for this project's backend (@proofage/node for
-     Node.js or Deno; proofage for Python; proofage/php-sdk for PHP; proofage/laravel-client
-     for Laravel 12+) and use it for every API call and for webhook verification. Do not write
-     your own request signing unless the backend's language has no SDK;
+     Node.js or Deno; proofage for Python; github.com/ProofAge/go-sdk for Go; the proofage gem
+     for Ruby and Rails; proofage/php-sdk for PHP; proofage/laravel-client for Laravel 12+)
+     and use it for every API call and for webhook verification. Do not write your own
+     request signing unless the backend's language has no SDK;
    - the backend creates the verification through the SDK, with external_id = our user ID
      and callback_url = a page of ours;
    - the frontend opens it with the Browser SDK (or redirects to its url);
