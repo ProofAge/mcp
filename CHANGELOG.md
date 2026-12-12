@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.2
+
+- Tool reference: `create-workspace` and `update-workspace` take `mobile_only` ("Mobile devices only": a person on a computer is sent to a phone); `set-test-verification-outcome` also finishes a verification nobody opened and takes the document data to report; `list-webhook-deliveries` says why a delivery failed (`failure_cause`, `failure_detail`).
+
 ## 1.2.1
 
 - The integration skill names the Go SDK (`github.com/ProofAge/go-sdk`) and the Ruby SDK (the `proofage` gem) among the official server SDKs, as the published integration prompt does.
