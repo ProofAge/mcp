@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.3
+
+- Google Antigravity can connect: its app, CLI and IDE, and its Remote Agents, are among the clients the server lets register.
+- Tool reference: `create-workspace` says Amazon Rekognition Face Liveness (`liveness_check: aws`) is chosen with `update-workspace`, which now offers it to every account on live workspaces with a card or invoice billing.
+
 ## 1.2.2
 
 - Tool reference: `create-workspace` and `update-workspace` take `mobile_only` ("Mobile devices only": a person on a computer is sent to a phone); `set-test-verification-outcome` also finishes a verification nobody opened and takes the document data to report; `list-webhook-deliveries` says why a delivery failed (`failure_cause`, `failure_detail`).
