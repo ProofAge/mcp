@@ -32,16 +32,22 @@ Claude Code:
 
 Then run `/mcp` to sign in. If you added the server by hand before, remove that entry first, or it will be listed twice.
 
-Cursor: open [ProofAge in the Cursor directory](https://cursor.directory/plugins/proofage) and choose **Add to Cursor**, then sign in from the MCP settings.
+Cursor: add the server to `~/.cursor/mcp.json`, then sign in from the MCP settings:
 
-The plugin is the server address, two skills and, in Cursor, one rule. Nothing in it runs on your machine.
+```json
+{ "mcpServers": { "proofage": { "url": "https://app.proofage.net/mcp/admin" } } }
+```
+
+Grok Build: open [ProofAge in the Grok Build Directory](https://grok-build.directory/plugins/proofage) and choose **Add to Grok Build**.
+
+The plugin is the server address, two skills and, in Grok Build, one rule. Nothing in it runs on your machine.
 
 ## Where to find it
 
 | Directory | Listing | Updated |
 | --- | --- | --- |
 | Official MCP Registry | [`net.proofage/proofage`](https://registry.modelcontextprotocol.io/v0/servers?search=net.proofage/proofage) | By hand, from `server.json` |
-| Cursor directory | [ProofAge](https://cursor.directory/plugins/proofage) | By hand, in the listing's edit form |
+| Grok Build Directory (formerly Cursor directory) | [ProofAge](https://grok-build.directory/plugins/proofage) | By hand, in the listing's edit form |
 | mcp.so | [ProofAge: KYC and age verification](https://mcp.so/servers/proofage-kyc-and-age-verification) | By hand, in the submission's edit form (the overview carries the tool list) |
 | Glama | [ProofAge](https://glama.ai/mcp/connectors/net.proofage/proofage) | Imported from the registry |
 | Claude Code | `/plugin marketplace add ProofAge/mcp` | From this repository |
