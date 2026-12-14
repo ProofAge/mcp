@@ -63,7 +63,7 @@ How to release a change: [RELEASING.md](RELEASING.md).
 The server lists only the tools your role may use. `prepare-` and `confirm-` tools are the two steps of a destructive action.
 
 <!-- tools:start -->
-The server has 26 tools.
+The server has 30 tools.
 
 ### Workspaces and keys
 
@@ -87,6 +87,10 @@ The server has 26 tools.
 | `get-verification-stats` | Get the dashboard's figures: volumes and how people's attempts ended. | read | Administrator, Developer, Support specialist |
 | `create-verification` | Create a verification session and return the URL the person opens. | write | Administrator, Developer, Support specialist |
 | `correct-document-fields` | Correct document fields the reader got wrong on a verification. | write | Administrator, Support specialist |
+| `prepare-approve-verification` | Preview approving a declined verification by hand and get a challenge token. | read | Administrator, Developer, Support specialist |
+| `confirm-approve-verification` | Approve a declined verification with the challenge token, the phrase and a reason. | write | Administrator, Developer, Support specialist |
+| `prepare-decline-verification` | Preview declining an approved verification by hand and get a challenge token. | read | Administrator, Developer, Support specialist |
+| `confirm-decline-verification` | Decline an approved verification with the challenge token, the phrase and a reason. | write | Administrator, Developer, Support specialist |
 | `set-test-verification-outcome` | Set the final status of a verification in a test workspace and send its webhook. | write | Administrator, Developer |
 
 ### Webhooks

@@ -13,6 +13,10 @@
   "get-verification-stats": { "group": "Verifications", "summary": "Get the dashboard's figures: volumes and how people's attempts ended." },
   "create-verification": { "group": "Verifications", "summary": "Create a verification session and return the URL the person opens." },
   "correct-document-fields": { "group": "Verifications", "summary": "Correct document fields the reader got wrong on a verification." },
+  "prepare-approve-verification": { "group": "Verifications", "summary": "Preview approving a declined verification by hand and get a challenge token." },
+  "confirm-approve-verification": { "group": "Verifications", "summary": "Approve a declined verification with the challenge token, the phrase and a reason." },
+  "prepare-decline-verification": { "group": "Verifications", "summary": "Preview declining an approved verification by hand and get a challenge token." },
+  "confirm-decline-verification": { "group": "Verifications", "summary": "Decline an approved verification with the challenge token, the phrase and a reason." },
   "set-test-verification-outcome": { "group": "Verifications", "summary": "Set the final status of a verification in a test workspace and send its webhook." },
 
   "list-webhook-deliveries": { "group": "Webhooks", "summary": "List the webhook deliveries sent to your endpoints, newest first." },

@@ -1,6 +1,6 @@
 ---
 name: proofage-support
-description: Look up ProofAge verifications and handle support requests through the ProofAge MCP server. Use when the user asks why a verification was declined, for approval figures, to send a verification link, to check or replay webhook deliveries, to correct a misread document field, to block or unblock a face, or to erase a person's data.
+description: Look up ProofAge verifications and handle support requests through the ProofAge MCP server. Use when the user asks why a verification was declined, for approval figures, to send a verification link, to check or replay webhook deliveries, to correct a misread document field, to approve a declined verification or decline an approved one by hand, to block or unblock a face, or to erase a person's data.
 ---
 
 # ProofAge support
@@ -18,14 +18,15 @@ Use the `proofage` MCP server. If it is not connected, tell the user to sign in:
 | A webhook did not arrive or the handler fails | `list-webhook-deliveries`. To send a failed delivery again, use `retry-webhook-delivery`; to send the latest delivery of a verification again whatever the answer was, use `resend-webhook-delivery`. In a test workspace, `get-webhook-delivery-request` returns the exact signed request to replay against a local handler. The last three need the Administrator or Developer role. |
 | A webhook was answered with `403`, `406`, `429` or `503` and an HTML page | The site's firewall stopped it, usually a Cloudflare challenge (`Just a moment...`). Read `/integration/webhooks-blocked` with `read-docs-page`, tell the user the address to allow and the webhook path, and send the delivery again with `resend-webhook-delivery` once they have changed the firewall. |
 | A document field was read wrongly | `correct-document-fields`. The status stays the same and no check is re-run. Administrator or Support specialist role. |
+| Approve a declined verification, or decline an approved one, by hand | `prepare-approve-verification` / `confirm-approve-verification`, or `prepare-decline-verification` / `confirm-decline-verification`. Any workspace type and any decline reason. Approving sends the webhook the new status and does not change the document data; if a field was misread, correct it with `correct-document-fields` too. `get-verification` shows earlier decisions in `decision_history`. |
 
-## Blocking, unblocking and erasing
+## Deciding by hand, blocking, unblocking and erasing
 
-Blocking a face, unblocking a face and erasing a person's data take two steps each.
+Approving or declining by hand, blocking a face, unblocking a face and erasing a person's data take two steps each.
 
 1. Call the `prepare-` tool. It changes nothing and returns a preview and a short-lived token.
 2. Show the preview to the user and wait for their agreement.
-3. Call the matching `confirm-` tool with the token, the exact confirmation phrase and a reason.
+3. Call the matching `confirm-` tool with the token, the exact confirmation phrase and a reason. The reason is the user's own words: ask them for it, never write one yourself.
 
 Erasing personal data cannot be undone. Use it only for a real request to erase, never to tidy up.
 

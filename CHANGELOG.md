@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.0
+
+- New tools: `prepare-approve-verification` / `confirm-approve-verification` approve a declined verification by hand, in any workspace type and for any decline reason; `prepare-decline-verification` / `confirm-decline-verification` decline an approved one. Both need a reason in the person's own words and are open to the Administrator, Developer and Support specialist roles. `get-verification` returns every earlier decision by hand in `decision_history`.
+- The support skill names the new tools and asks the agent to take the reason from the user.
+
 ## 1.2.3
 
 - Google Antigravity can connect: its app, CLI and IDE, and its Remote Agents, are among the clients the server lets register.
