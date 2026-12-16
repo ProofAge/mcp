@@ -69,7 +69,13 @@ How to release a change: [RELEASING.md](RELEASING.md).
 The server lists only the tools your role may use. `prepare-` and `confirm-` tools are the two steps of a destructive action.
 
 <!-- tools:start -->
-The server has 30 tools.
+The server has 31 tools.
+
+### Account
+
+| Tool | What it does | Type | Roles |
+| --- | --- | --- | --- |
+| `whoami` | Say who is signed in: name, email, role and company. | read | Administrator, Developer, Support specialist |
 
 ### Workspaces and keys
 

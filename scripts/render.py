@@ -10,7 +10,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 START, END = "<!-- tools:start -->", "<!-- tools:end -->"
-GROUPS = ["Workspaces and keys", "Verifications", "Webhooks", "Blocklist", "Personal data", "Docs"]
+GROUPS = ["Account", "Workspaces and keys", "Verifications", "Webhooks", "Blocklist", "Personal data", "Docs"]
 ROLE_NAMES = {
     "administrator": "Administrator",
     "developer": "Developer",

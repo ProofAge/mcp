@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.0
+
+- New tool: `whoami` says who the assistant is connected as: your name, email, role and company. It takes no input and every role has it.
+
 ## 1.3.0
 
 - New tools: `prepare-approve-verification` / `confirm-approve-verification` approve a declined verification by hand, in any workspace type and for any decline reason; `prepare-decline-verification` / `confirm-decline-verification` decline an approved one. Both need a reason in the person's own words and are open to the Administrator, Developer and Support specialist roles. `get-verification` returns every earlier decision by hand in `decision_history`.

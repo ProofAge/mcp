@@ -1,4 +1,6 @@
 {
+  "whoami": { "group": "Account", "summary": "Say who is signed in: name, email, role and company." },
+
   "create-workspace": { "group": "Workspaces and keys", "summary": "Create a test or live workspace and return its integration guide." },
   "update-workspace": { "group": "Workspaces and keys", "summary": "Change a workspace's settings; on a live workspace this only returns a preview." },
   "confirm-live-workspace-change": { "group": "Workspaces and keys", "summary": "Apply a live workspace change that was previewed, after the person agrees." },

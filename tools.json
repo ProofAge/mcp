@@ -1,5 +1,16 @@
 [
   {
+    "name": "whoami",
+    "title": "Who Am I",
+    "description": "Say who is signed in (name and email), the role they have and the company they work in. A company is the account your workspaces belong to. Use it to confirm which account the assistant is connected to; for a ProofAge administrator without a default company, company is null.",
+    "read_only": true,
+    "roles": [
+      "administrator",
+      "developer",
+      "support_specialist"
+    ]
+  },
+  {
     "name": "list-verifications",
     "title": "List Verifications",
     "description": "List verifications with optional filters. The date range may not exceed 31 days. For the dashboard's figures and the share approved on the first attempt use get-verification-stats. To break the rows down by raw status use `group_by: \"status\"` — `counts` keyed by every status in ONE call, no per-row data, by the day a verification was created, across every workspace (test included), and it honours the email, external_id and workspace filters; it is not the dashboard's count. `per_page` is capped at 50, so do not try to cover a large `total` in a single unfiltered page — use `group_by` for counts, or page through for rows. To list rows for several statuses at once, pass `statuses` (array) rather than calling once per status. Use `select` to project extra per-item field groups (e.g. [\"age\"], [\"document\",\"smart_signals\"]) instead of calling get-verification per row; pass [\"__catalog__\"] alone to discover available groups. The authoritative outcome reason is `decision.final_reason` (with `reason_label`/`severity`/`scope`); `result_summary` is a non-authoritative pipeline snapshot that can be stale — do not read the decline/resubmit reason from it.",
