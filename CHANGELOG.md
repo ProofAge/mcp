@@ -2,7 +2,7 @@
 
 ## 1.4.1
 
-- Tool reference: `create-workspace` takes a minimum age (`age_threshold`) from 16 to 21 for facial age estimation; it used to be exactly 18. Document verification still takes 16 to 25.
+- Tool reference: `create-workspace` and `update-workspace` take a minimum age (`age_threshold`) from 16 to 21 for facial age estimation; it used to be exactly 18. Document verification still takes 16 to 25.
 
 ## 1.4.0
 
