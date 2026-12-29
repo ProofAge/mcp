@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.4.2
+
+- Tool reference: the approve and decline tools also finish a live verification in `review`, where it waits when the ID document does not match the expected name or date of birth, or could not be compared with them. `set-test-verification-outcome` can rehearse that in a test workspace.
+- The support skill explains how to finish a verification that waits for review.
+
 ## 1.4.1
 
 - Tool reference: `create-workspace` and `update-workspace` take a minimum age (`age_threshold`) from 16 to 21 for facial age estimation; it used to be exactly 18. Document verification still takes 16 to 25.
