@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.3
+
+- Tool reference: `resend-webhook-delivery` sends to the workspace's current webhook URL, not to the address of the original delivery. When the workspace has no webhook URL, it answers `NO_WEBHOOK_URL`. A subscription's delivery still goes to the subscription's URL.
+
 ## 1.4.2
 
 - Tool reference: the approve and decline tools also finish a live verification in `review`, where it waits when the ID document does not match the expected name or date of birth, or could not be compared with them. `set-test-verification-outcome` can rehearse that in a test workspace.
